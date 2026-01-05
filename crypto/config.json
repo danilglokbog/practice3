@@ -1,0 +1,9 @@
+{
+    "lots": [
+        "RUB",
+        "USD",
+        "BTC"
+    ],
+    "database_ip": "localhost",
+    "database_port": 7432
+}

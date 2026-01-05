@@ -1,0 +1,3 @@
+order_pk,user_id,pair_id,quantity,price,type,closed
+3,1,1,200.000000,0.010000,buy,1767623823
+4,2,1,200.000000,0.010000,sell,1767623823
